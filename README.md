@@ -29,6 +29,10 @@ Al mezclar y masterizar (especialmente grabaciones en vivo, baterías o guitarra
 | :---: | :---: |
 | ![EvenGain Match Mode](docs/assets/evengain-match.png) | ![EvenGain Target and Hold Mode](docs/assets/evengain-target-hold.png) |
 
+### En vivo dentro de Ableton Live 12
+
+![EvenGain v0.5.1 corriendo en Ableton Live 12](docs/assets/evengain-live12-real.png)
+
 ---
 
 ## Referencia de controles y medidores

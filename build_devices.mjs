@@ -1203,13 +1203,17 @@ export function buildMainPatcher() {
         showname: 0,
         shownumber: 0,
         bgcolor: T,
+        activebgcolor: T,
         bordercolor: T,
         focusbordercolor: T,
         slidercolor: T,
+        activeslidercolor: T,
         tribordercolor: T,
         tricolor: T,
         trioncolor: T,
         textcolor: T,
+        activetextcolor: T,
+        modulationcolor: T,
         parameter_enable: 1,
         saved_attribute_attributes: {
           valueof: {

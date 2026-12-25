@@ -277,6 +277,7 @@ test("Unified v0.5 EvenGain.amxd passes recursive patcher, hybrid Info View, tap
   );
   assert.deepEqual(boxes.get("smooth_dial").focusbordercolor, [0, 0, 0, 0]);
   assert.deepEqual(boxes.get("smooth_dial").trioncolor, [0, 0, 0, 0]);
+  assert.deepEqual(boxes.get("smooth_dial").activeslidercolor, [0, 0, 0, 0]);
   assert.ok(boxes.get("meter_l").presentation_rect[0] >= canvas.presentation_rect[2]);
   assert.ok(boxes.get("meter_r").presentation_rect[0] >= boxes.get("meter_l").presentation_rect[0] + boxes.get("meter_l").presentation_rect[2]);
 
