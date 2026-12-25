@@ -1,0 +1,11 @@
+{
+  "name": "evengain-m4l",
+  "version": "0.1.0",
+  "description": "Free, open-source LUFS auto-gain Max for Live devices for Ableton Live 12",
+  "type": "module",
+  "scripts": {
+    "build": "node build_devices.mjs",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
